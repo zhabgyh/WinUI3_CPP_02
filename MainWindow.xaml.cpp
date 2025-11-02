@@ -2,7 +2,7 @@
 #include "MainWindow.xaml.h"
 #include <winrt/Microsoft.UI.Windowing.h>
 #include <winrt/impl/Microsoft.UI.Windowing.0.h>
-#include <winrt/Windows.UI.Xaml.Interop.h>
+#include <winrt/Windows.UI.Xaml.Interop.h>  //xaml_typename
 
 #if __has_include("MainWindow.g.cpp")
 #include "MainWindow.g.cpp"
