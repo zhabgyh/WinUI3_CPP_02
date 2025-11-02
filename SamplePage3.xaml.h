@@ -1,6 +1,5 @@
 #pragma once
 
-#include "MainWindow.xaml.h"
 #include "SamplePage3.g.h"
 
 namespace winrt::WinUI3_CPP_02::implementation

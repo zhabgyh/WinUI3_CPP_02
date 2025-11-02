@@ -1,10 +1,6 @@
 #pragma once
 
 #include "MainWindow.g.h"
-#include "SamplePage1.xaml.h"
-#include "SamplePage2.xaml.h"
-#include "SamplePage3.xaml.h"
-#include "SamplePage4.xaml.h"
 
 
 using namespace winrt;

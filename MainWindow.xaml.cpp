@@ -19,6 +19,7 @@ namespace winrt::WinUI3_CPP_02::implementation
     {
         InitializeComponent();
 
+		// Extend content into title bar
         this->ExtendsContentIntoTitleBar(true);
 
 		// Set the initial selected item
@@ -41,6 +42,7 @@ namespace winrt::WinUI3_CPP_02::implementation
         throw hresult_not_implemented();
     }
 
+	// Handle NavigationView selection changes
     void MainWindow::nvSample_SelectionChanged(
         winrt::Windows::Foundation::IInspectable const& /* sender */,
         winrt::Microsoft::UI::Xaml::Controls::NavigationViewSelectionChangedEventArgs const& e)

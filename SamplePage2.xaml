@@ -9,7 +9,7 @@
     mc:Ignorable="d">
 
     <Grid>
-        <TextBlock Text="2" FontSize="24" HorizontalAlignment="Left"/>
+        <TextBlock Text="Page2" FontSize="24" HorizontalAlignment="Left" Margin="10"/>
 
     </Grid>
 </Page>

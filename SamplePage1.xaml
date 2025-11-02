@@ -8,7 +8,10 @@
     xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
     mc:Ignorable="d">
 
+<!--继承云母-->
+    
+    
     <Grid>
-        <TextBlock Text="1" FontSize="24" HorizontalAlignment="Left"/>
+        <TextBlock Text="This is a ForceFeedBack Glove App" FontSize="24" HorizontalAlignment="Center" VerticalAlignment="Center" Margin="100"/>
     </Grid>
 </Page>

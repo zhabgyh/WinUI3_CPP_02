@@ -10,14 +10,19 @@
     Title="ZHABGYH">
 
     <!--使用云母--> 
-    <Window.SystemBackdrop>
+    <!--<Window.SystemBackdrop>
         <MicaBackdrop Kind="BaseAlt"/>
-    </Window.SystemBackdrop>
+    </Window.SystemBackdrop>-->
 
+    <Window.SystemBackdrop>
+        <DesktopAcrylicBackdrop/>
+    </Window.SystemBackdrop>
+    
+    <!--导航样式-->
     <NavigationView x:Name="nvSample" 
                     PaneDisplayMode="Auto" 
                     IsBackButtonVisible="Collapsed" 
-                    IsSettingsVisible="False"
+                    IsSettingsVisible="True"
                     SelectionChanged="nvSample_SelectionChanged"
                     Header="ZHABGYH">
         <NavigationView.MenuItems>
@@ -36,9 +41,18 @@
                                 Tag="page3"/>
             <NavigationViewItem x:Name="Item4" 
                                 Icon="Add" 
-                                Content="4"
+                                Content="Another"
                                 Tag="page4"/>
         </NavigationView.MenuItems>
+
+        <!--页脚菜单项-->
+        <NavigationView.FooterMenuItems>
+            <NavigationViewItem x:Name="Item5" 
+                    Icon="Add" 
+                    Content="Another"
+                    Tag="page5"/>
+        </NavigationView.FooterMenuItems>
+        
         <Frame x:Name="contentFrame" 
                Margin="0,0,0,0" />
     </NavigationView>
